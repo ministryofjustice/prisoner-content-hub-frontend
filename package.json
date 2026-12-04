@@ -29,7 +29,7 @@
   },
   "engines": {
     "node": "^24",
-    "npm": "^11"
+    "npm": "^11||^12"
   },
   "jest": {
     "verbose": true,
@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@ministryofjustice/frontend": "^8.0.1",
-    "@sentry/node": "^11.12.0",
+    "@sentry/node": "^11.19.0",
     "applicationinsights": "^2.9.8",
     "axios": "^1.21.1",
     "body-parser": "^2.4.0",
@@ -55,32 +55,32 @@
     "govuk-frontend": "^5.14.0",
     "helmet": "^8.3.0",
     "i18next": "^26.7.2",
-    "i18next-fs-backend": "^2.6.12",
-    "i18next-http-middleware": "^3.10.2",
-    "jquery": "^3.7.1",
-    "jsona": "1.9.7",
+    "i18next-fs-backend": "^2.7.3",
+    "i18next-http-middleware": "^3.11.1",
+    "jquery": "^3.8.0",
+    "jsona": "1.14.0",
     "jsonwebtoken": "^9.0.3",
     "knex": "^3.3.0",
     "mkdirp": "^3.0.1",
     "nocache": "^4.0.0",
     "nunjucks": "^3.2.4",
     "pg": "^8.23.1",
-    "redis": "^6.3.1",
+    "redis": "^6.4.0",
     "video.js": "^8.24.2",
-    "zod": "^4.6.6"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.29.13",
-    "@ministryofjustice/hmpps-npm-script-allowlist": "0.0.6",
+    "@ministryofjustice/hmpps-npm-script-allowlist": "0.1.0",
     "cheerio": "^1.2.0",
     "eslint": "^8.57.1",
     "eslint-config-airbnb-base": "^15.0.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-import": "^2.32.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jsdom": "^26.1.0",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "nock": "^14.0.17",
     "nodemon": "^3.1.14",
     "prettier": "^3.10.1",
@@ -91,8 +91,10 @@
     "js-yaml": "^4.3.2",
     "undici": "^8.12.4",
     "@opentelemetry/core": "^2.12.1",
-      "minimatch@9 || 10 || 11": "^11.0.1",
-      "glob": "^14.0.5",
-      "moment": "^2.31.0"
-    }
+    "minimatch@9 || 10 || 11": "^11.0.1",
+    "glob": "^14.0.6",
+    "moment": "^2.31.0",
+    "cross-spawn": "^7.1.2",
+    "tar": "^8.0.5"
+  }
 }
