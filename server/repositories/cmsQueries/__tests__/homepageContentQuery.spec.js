@@ -57,8 +57,8 @@ describe('HomepageContent query', () => {
         fieldSummary: undefined,
         fieldMojThumbnailImage: {
           imageStyleUri: {
-            tile_small: 'image-url',
-            tile_large: 'image-url',
+            tileSmall: 'image-url',
+            tileLarge: 'image-url',
           },
           resourceIdObjMeta: {
             alt: 'Alt text',
@@ -77,7 +77,7 @@ describe('HomepageContent query', () => {
         fieldSummary: undefined,
         fieldMojThumbnailImage: {
           imageStyleUri: {
-            tile_small: 'small-image-url',
+            tileSmall: 'small-image-url',
           },
           resourceIdObjMeta: {
             alt: 'Alt text',
@@ -96,7 +96,7 @@ describe('HomepageContent query', () => {
         fieldSummary: undefined,
         fieldMojThumbnailImage: {
           imageStyleUri: {
-            tile_small: 'small-image-url',
+            tileSmall: 'small-image-url',
           },
           resourceIdObjMeta: {
             alt: 'Alt text',

@@ -18,7 +18,7 @@ describe('Series with no defined related content page query', () => {
         type: 'taxonomy_term--series',
         description: { processed: `description1` },
         fieldMojThumbnailImage: {
-          imageStyleUri: { tile_large: `tile_large1` },
+          imageStyleUri: { tileLarge: `tileLarge1` },
           resourceIdObjMeta: { alt: `alt1` },
         },
         displayUrl: undefined,
@@ -33,7 +33,7 @@ describe('Series with no defined related content page query', () => {
         summary: 'description1',
         externalContent: false,
         image: {
-          url: `tile_large1`,
+          url: `tileLarge1`,
           alt: `alt1`,
         },
         isNew: false,

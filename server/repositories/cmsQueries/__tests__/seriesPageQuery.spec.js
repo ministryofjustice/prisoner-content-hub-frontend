@@ -26,7 +26,7 @@ describe('Series page query', () => {
       description: { processed: `description${UUID}` },
       fieldExcludeFeedback: undefined,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_large: `tile_large${UUID}` },
+        imageStyleUri: { tileLarge: `tileLarge${UUID}` },
         resourceIdObjMeta: { alt: `alt${UUID}` },
       },
       path: { alias: `/tags/${UUID}` },
@@ -36,7 +36,7 @@ describe('Series page query', () => {
       title: `title${id}`,
       fieldSummary: `summary${id}`,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_small: `tile_small${id}` },
+        imageStyleUri: { tileSmall: `tileSmall${id}` },
         resourceIdObjMeta: { alt: `alt${id}` },
       },
       type: 'node--moj_video_item',
@@ -51,7 +51,7 @@ describe('Series page query', () => {
       summary: `summary${id}`,
       contentUrl: `/content/${id}`,
       image: {
-        url: `tile_small${id}`,
+        url: `tileSmall${id}`,
         alt: `alt${id}`,
       },
       isNew: false,
@@ -73,7 +73,7 @@ describe('Series page query', () => {
         title: `name${UUID}`,
         summary: `description${UUID}`,
         image: {
-          url: `tile_large${UUID}`,
+          url: `tileLarge${UUID}`,
           alt: `alt${UUID}`,
         },
         isNew: false,
@@ -103,7 +103,7 @@ describe('Series page query', () => {
         title: `name${UUID}`,
         summary: `description${UUID}`,
         image: {
-          url: `tile_large${UUID}`,
+          url: `tileLarge${UUID}`,
           alt: `alt${UUID}`,
         },
         isNew: false,

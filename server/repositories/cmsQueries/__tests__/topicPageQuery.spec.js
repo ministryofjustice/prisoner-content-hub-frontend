@@ -26,7 +26,7 @@ describe('Secondary Tag page query', () => {
       description: { processed: `description${id}` },
       fieldExcludeFeedback: true,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_large: `tile_large${id}` },
+        imageStyleUri: { tileLarge: `tileLarge${id}` },
         resourceIdObjMeta: { alt: `alt${id}` },
       },
       path: { alias: `/tags/${id}` },
@@ -37,7 +37,7 @@ describe('Secondary Tag page query', () => {
       type: 'node--moj_video_item',
       fieldSummary: `description${id}`,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_small: `tile_small${id}` },
+        imageStyleUri: { tileSmall: `tileSmall${id}` },
         resourceIdObjMeta: { alt: `alt${id}` },
       },
       fieldTopics,
@@ -51,7 +51,7 @@ describe('Secondary Tag page query', () => {
       title: `name${id}`,
       summary: `description${id}`,
       image: {
-        url: `tile_large${id}`,
+        url: `tileLarge${id}`,
         alt: `alt${id}`,
       },
       isNew: false,
@@ -68,7 +68,7 @@ describe('Secondary Tag page query', () => {
       summary: `description${id}`,
       contentUrl: `/content/${id}`,
       image: {
-        url: `tile_small${id}`,
+        url: `tileSmall${id}`,
         alt: `alt${id}`,
       },
       isNew: false,
