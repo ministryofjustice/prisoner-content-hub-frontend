@@ -11,7 +11,7 @@ const getImage = (data, type) => {
   };
 };
 
-const getLargeImage = data => getImage(data, 'tile_large');
+const getLargeImage = data => getImage(data, 'tileLarge');
 
 const isNew = fromDate => differenceInDays(new Date(), new Date(fromDate)) <= 2;
 
@@ -46,13 +46,13 @@ const getTile = (item, imageSize) => {
   };
 };
 
-const getSmallTile = item => getTile(item, 'tile_small');
-const getLargeTile = item => getTile(item, 'tile_large');
+const getSmallTile = item => getTile(item, 'tileSmall');
+const getLargeTile = item => getTile(item, 'tileLarge');
 
 const getPublishedAtSmallTile = item =>
   cropTextWithEllipsis(
     {
-      ...getTile(item, 'tile_small'),
+      ...getTile(item, 'tileSmall'),
       publishedAt: item?.publishedAt
         ? format(new Date(item?.publishedAt), 'EEEE d MMMM')
         : '',

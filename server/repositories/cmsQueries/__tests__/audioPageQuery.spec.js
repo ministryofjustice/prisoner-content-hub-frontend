@@ -73,7 +73,7 @@ describe('Audio page query', () => {
         fieldMojThumbnailImage: {
           type: 'file--file',
           imageStyleUri: {
-            tile_large: 'https://cms.org/jdajsgjdfj.jpg',
+            tileLarge: 'https://cms.org/jdajsgjdfj.jpg',
           },
           resourceIdObjMeta: {
             alt: 'faith',

@@ -22,8 +22,8 @@ let imgData;
 beforeEach(() => {
   imgData = {
     imageStyleUri: {
-      tile_large: LARGE_TILE,
-      tile_small: SMALL_TILE,
+      tileLarge: LARGE_TILE,
+      tileSmall: SMALL_TILE,
     },
     resourceIdObjMeta: {
       alt: ALT_TEXT,
@@ -51,7 +51,7 @@ describe('getLargeImage', () => {
   describe('with partial data', () => {
     it('should return only the image if provided', () => {
       expect(
-        getLargeImage({ imageStyleUri: { tile_large: LARGE_TILE } }),
+        getLargeImage({ imageStyleUri: { tileLarge: LARGE_TILE } }),
       ).toEqual({ url: LARGE_TILE, alt: '' });
     });
     it('should return only the alt if provided', () => {
@@ -73,8 +73,8 @@ describe('getting tile data', () => {
       fieldSummary: 'summary',
       fieldMojThumbnailImage: {
         imageStyleUri: {
-          tile_small: 'tile_small',
-          tile_large: 'tile_large',
+          tileSmall: 'tileSmall',
+          tileLarge: 'tileLarge',
         },
         resourceIdObjMeta: { alt: 'alt' },
       },
@@ -90,7 +90,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -104,7 +104,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: true,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -124,7 +124,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: true,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -144,7 +144,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -160,7 +160,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_large', alt: 'alt' },
+          image: { url: 'tileLarge', alt: 'alt' },
           isNew: false,
         });
       });
@@ -174,7 +174,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: true,
-          image: { url: 'tile_large', alt: 'alt' },
+          image: { url: 'tileLarge', alt: 'alt' },
           isNew: false,
         });
       });
@@ -194,7 +194,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: true,
-          image: { url: 'tile_large', alt: 'alt' },
+          image: { url: 'tileLarge', alt: 'alt' },
           isNew: false,
         });
       });
@@ -214,7 +214,7 @@ describe('getting tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_large', alt: 'alt' },
+          image: { url: 'tileLarge', alt: 'alt' },
           isNew: false,
         });
       });
@@ -228,8 +228,8 @@ describe('getting tile data', () => {
       description: { processed: 'summary' },
       fieldMojThumbnailImage: {
         imageStyleUri: {
-          tile_small: 'tile_small',
-          tile_large: 'tile_large',
+          tileSmall: 'tileSmall',
+          tileLarge: 'tileLarge',
         },
         resourceIdObjMeta: { alt: 'alt' },
       },
@@ -244,7 +244,7 @@ describe('getting tile data', () => {
           summary: 'summary',
           contentUrl: '/tags/42',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -259,7 +259,7 @@ describe('getting tile data', () => {
           summary: 'summary',
           contentUrl: '/tags/42',
           externalContent: false,
-          image: { url: 'tile_large', alt: 'alt' },
+          image: { url: 'tileLarge', alt: 'alt' },
           isNew: false,
         });
       });
@@ -273,8 +273,8 @@ describe('getting tile data', () => {
       description: { processed: 'summary' },
       fieldMojThumbnailImage: {
         imageStyleUri: {
-          tile_small: 'tile_small',
-          tile_large: 'tile_large',
+          tileSmall: 'tileSmall',
+          tileLarge: 'tileLarge',
         },
         resourceIdObjMeta: { alt: 'alt' },
       },
@@ -293,7 +293,7 @@ describe('getting tile data', () => {
           summary: 'summary',
           contentUrl: '/tags/42',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -312,7 +312,7 @@ describe('getting tile data', () => {
           summary: 'summary',
           contentUrl: '/tags/42',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
         });
       });
@@ -464,8 +464,8 @@ describe('with content tile data', () => {
     fieldSummary: 'summary',
     fieldMojThumbnailImage: {
       imageStyleUri: {
-        tile_small: 'tile_small',
-        tile_large: 'tile_large',
+        tileSmall: 'tileSmall',
+        tileLarge: 'tileLarge',
       },
       resourceIdObjMeta: { alt: 'alt' },
     },
@@ -488,7 +488,7 @@ describe('with content tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
           publishedAt: 'Friday 10 July',
         });
@@ -510,7 +510,7 @@ describe('with content tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
           publishedAt: 'Friday 10 July',
         });
@@ -526,7 +526,7 @@ describe('with content tile data', () => {
           contentUrl: '/content/42',
           displayUrl: 'link',
           externalContent: false,
-          image: { url: 'tile_small', alt: 'alt' },
+          image: { url: 'tileSmall', alt: 'alt' },
           isNew: false,
           publishedAt: '',
         });
@@ -543,7 +543,7 @@ describe('with content tile data', () => {
         contentUrl: '/content/42',
         displayUrl: 'link',
         externalContent: false,
-        image: { url: 'tile_small', alt: 'alt' },
+        image: { url: 'tileSmall', alt: 'alt' },
         isNew: false,
       });
     });
@@ -557,7 +557,7 @@ describe('with content tile data', () => {
         contentUrl: '/content/42',
         displayUrl: 'link',
         externalContent: true,
-        image: { url: 'tile_small', alt: 'alt' },
+        image: { url: 'tileSmall', alt: 'alt' },
         isNew: false,
       });
     });
@@ -577,7 +577,7 @@ describe('with content tile data', () => {
         contentUrl: '/content/42',
         displayUrl: 'link',
         externalContent: false,
-        image: { url: 'tile_small', alt: 'alt' },
+        image: { url: 'tileSmall', alt: 'alt' },
         isNew: false,
       });
     });
@@ -597,7 +597,7 @@ describe('with content tile data', () => {
         contentUrl: '/content/42',
         displayUrl: 'link',
         externalContent: true,
-        image: { url: 'tile_small', alt: 'alt' },
+        image: { url: 'tileSmall', alt: 'alt' },
         isNew: false,
       });
     });

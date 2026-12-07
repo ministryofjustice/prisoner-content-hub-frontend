@@ -58,7 +58,7 @@
     "i18next-fs-backend": "^2.7.3",
     "i18next-http-middleware": "^3.11.1",
     "jquery": "^3.8.0",
-    "jsona": "1.14.0",
+    "jsona": "^1.14.0",
     "jsonwebtoken": "^9.0.3",
     "knex": "^3.3.0",
     "mkdirp": "^3.0.1",

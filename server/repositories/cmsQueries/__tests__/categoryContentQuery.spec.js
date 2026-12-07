@@ -32,7 +32,7 @@ describe('Category collection query', () => {
       type: 'node--moj_video_item',
       fieldSummary: `summary_101`,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_small: `tile_small_101` },
+        imageStyleUri: { tileSmall: `tileSmall_101` },
         resourceIdObjMeta: { alt: `alt_101` },
       },
       path: { alias: `/content/101` },
@@ -46,7 +46,7 @@ describe('Category collection query', () => {
       summary: `summary_101`,
       contentUrl: `/content/101`,
       image: {
-        url: `tile_small_101`,
+        url: `tileSmall_101`,
         alt: `alt_101`,
       },
       isNew: false,

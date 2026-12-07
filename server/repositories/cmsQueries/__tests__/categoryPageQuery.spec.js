@@ -20,7 +20,7 @@ describe('Category collection query', () => {
       type: 'node--moj_video_item',
       fieldSummary: `summary_101`,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_small: `tile_small_101` },
+        imageStyleUri: { tileSmall: `tileSmall_101` },
         resourceIdObjMeta: { alt: `alt_101` },
       },
       path: { alias: `/content/101` },
@@ -34,7 +34,7 @@ describe('Category collection query', () => {
       name: `name`,
       fieldExcludeFeedback: true,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_small: `tile_small` },
+        imageStyleUri: { tileSmall: `tileSmall` },
         resourceIdObjMeta: { alt: `alt` },
       },
       path: { alias: `/tags/101` },
@@ -51,7 +51,7 @@ describe('Category collection query', () => {
       fieldDescription: { processed: `description` },
       fieldExcludeFeedback: true,
       fieldMojThumbnailImage: {
-        imageStyleUri: { tile_small: `tile_small` },
+        imageStyleUri: { tileSmall: `tileSmall` },
         resourceIdObjMeta: { alt: `alt` },
       },
       path: { alias: `/tags/101` },
@@ -63,7 +63,7 @@ describe('Category collection query', () => {
       summary: 'summary_101',
       contentUrl: `/content/101`,
       image: {
-        url: `tile_small_101`,
+        url: `tileSmall_101`,
         alt: `alt_101`,
       },
       isNew: false,
@@ -78,7 +78,7 @@ describe('Category collection query', () => {
       id: '1001',
       image: {
         alt: 'alt',
-        url: 'tile_small',
+        url: 'tileSmall',
       },
       isNew: false,
       summary: undefined,
@@ -92,7 +92,7 @@ describe('Category collection query', () => {
       id: '1001',
       image: {
         alt: 'alt',
-        url: 'tile_small',
+        url: 'tileSmall',
       },
       isNew: false,
       summary: undefined,

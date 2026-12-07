@@ -45,8 +45,8 @@ describe('Recently Added Content page query', () => {
           },
           fieldMojThumbnailImage: {
             imageStyleUri: {
-              tile_large: 'AWS_URL',
-              tile_small: 'AWS_URL',
+              tileLarge: 'AWS_URL',
+              tileSmall: 'AWS_URL',
             },
             resourceIdObjMeta: {
               alt: 'IMAGE_ALT_TEXT',
