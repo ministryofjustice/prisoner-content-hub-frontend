@@ -39,9 +39,9 @@
   },
   "dependencies": {
     "@ministryofjustice/frontend": "^8.0.1",
-    "@sentry/node": "^11.19.0",
+    "@sentry/node": "^11.23.0",
     "applicationinsights": "^2.9.8",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "body-parser": "^2.4.0",
     "bunyan": "^1.8.15",
     "bunyan-format": "^0.2.1",
@@ -56,7 +56,7 @@
     "helmet": "^8.3.0",
     "i18next": "^26.7.2",
     "i18next-fs-backend": "^2.7.3",
-    "i18next-http-middleware": "^3.11.1",
+    "i18next-http-middleware": "^3.11.2",
     "jquery": "^3.8.0",
     "jsona": "^1.14.0",
     "jsonwebtoken": "^9.0.3",
@@ -70,7 +70,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@babel/eslint-parser": "^7.29.13",
+    "@babel/eslint-parser": "^7.29.17",
     "@ministryofjustice/hmpps-npm-script-allowlist": "0.1.0",
     "cheerio": "^1.2.0",
     "eslint": "^8.57.1",
@@ -80,21 +80,21 @@
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jsdom": "^26.1.0",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "nock": "^14.0.17",
     "nodemon": "^3.1.14",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "sass": "^1.108.2",
     "supertest": "^7.3.2"
   },
   "overrides": {
     "js-yaml": "^4.3.2",
-    "undici": "^8.12.4",
+    "undici": "^8.14.1",
     "@opentelemetry/core": "^2.12.1",
     "minimatch@9 || 10 || 11": "^11.0.1",
-    "glob": "^14.0.6",
+    "glob": "^14.0.7",
     "moment": "^2.31.0",
     "cross-spawn": "^7.1.2",
-    "tar": "^8.0.5"
+    "tar": "^8.1.3"
   }
 }
