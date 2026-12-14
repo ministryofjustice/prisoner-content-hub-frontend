@@ -14,4 +14,4 @@ ingress:
       cert_secret: prisoner-content-hub-frontend-certificate
 
 generic-prometheus-alerts:
-  alertSeverity: hmpps-launchpad
+  targetApplication: prisoner-content-hub-frontend
