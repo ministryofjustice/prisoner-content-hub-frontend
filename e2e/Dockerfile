@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.65.1-jammy
+FROM mcr.microsoft.com/playwright:v1.66.1-jammy
 WORKDIR /app
 
 COPY .allowed-scripts.mjs .
