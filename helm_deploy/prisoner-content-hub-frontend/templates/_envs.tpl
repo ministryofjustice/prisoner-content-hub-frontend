@@ -107,4 +107,10 @@ env:
           name: {{ .Values.application.s3.secretName }}
           key: bucket_name
 
+    - name: S3_CNAME
+      valueFrom:
+        secretKeyRef:
+          name: {{ .Values.application.s3.secretName }}
+          key: cloudfront_url
+
 {{- end -}}
